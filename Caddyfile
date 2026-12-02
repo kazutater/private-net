@@ -1,0 +1,7 @@
+:8080 {
+    respond "4AAC Wakeup Endpoint Active!"
+}
+
+http://home.4aac {
+    respond "Welcome to the 4AAC Staff Network!"
+}
